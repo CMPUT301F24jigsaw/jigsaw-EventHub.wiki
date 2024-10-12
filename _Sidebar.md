@@ -1,4 +1,1 @@
-* [Home][About][Members][Milestones]
-* [Backlog]
-* [Storyboard] [UI][Sequences]
-* [CRC] [Cards]
+* [[Home][About][Members][Milestones]]
