@@ -7,8 +7,8 @@ Android app to help you share, find and join local events in nearby communities.
 - Rishi Renchen 
 - Rishabh Sharma
 - Vikasini Senthilkumar
-- Tomiwa
-- Excel 
+- Oluwatomiwa Orimoloye
+- Excel Ojeifo 
 - Ashwin Chockalingam Shanmugam 
 
 ## Project Part 2 Deliverables
