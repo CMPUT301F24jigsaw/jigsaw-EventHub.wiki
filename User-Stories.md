@@ -186,7 +186,7 @@
 | User Story ID | US 02.07.03                                                             |
 | Description   | As an organizer I want to send a notification to all cancelled entrants |
 
-#Admin 
+# Admin 
 
 | Type          | Description                                              |
 |---------------|----------------------------------------------------------|
