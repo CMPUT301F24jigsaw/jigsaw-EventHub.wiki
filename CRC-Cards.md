@@ -2,7 +2,7 @@
 ## User
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
-| Base class for all user types | Attendee, Organizer, Admin |
+| Base class for all user types | Entrant, Organizer, Admin |
 | Manage personal information | Profile |
 | Upload/remove profile picture | Profile |
 | Receive notifications | Notification |
@@ -16,32 +16,32 @@
 | Handle database transactions | All other DB classes |
 | Ensure data consistency | All other DB classes |
 
-## Attendee
+## Entrant
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Join waiting list for events | Event, WaitingList |
 | Leave waiting list | Event, WaitingList |
 | Accept/decline event invitations | Event, Notification |
-| Store and retrieve attendee data | AttendeeDB |
+| Store and retrieve entrant data | EntrantDB |
 | Scan QR codes | QRCode |
 
-## AttendeeDB
+## EntrantDB
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
-| Store and retrieve attendee data | Attendee, DB |
-| Manage attendee profiles | Attendee, DB |
-| Handle attendee authentication | Attendee, DB |
+| Store and retrieve Entrant data | Entrant, DB |
+| Manage entrant profiles | Entrant, DB |
+| Handle entrant authentication | Entrant, DB |
 
 ## Organizer
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Create and manage events | Event, EventDB |
 | Generate QR codes for events | QRCode |
-| View attendee lists | Attendee, WaitingList |
+| View entrant lists | Entrant, WaitingList |
 | Manage facility profile | Profile |
 | Upload/update event posters | Event |
-| Set attendee limits | Event, WaitingList |
-| Initiate attendee selection | WaitingList |
+| Set entrant limits | Event, WaitingList |
+| Initiate entrant selection | WaitingList |
 | Send notifications | Notification |
 | Manage cancellations | Event, WaitingList, Notification |
 | Store and retrieve organizer data | OrganizerDB |
@@ -104,23 +104,23 @@
 ## WaitingList
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
-| Maintain list of interested attendees | Event, Attendee, WaitingListDB |
-| Handle attendee selection | Event, Attendee, WaitingListDB |
-| Manage attendee limits | Event, Organizer, WaitingListDB |
+| Maintain list of interested entrants | Event, Entrant, WaitingListDB |
+| Handle entrant selection | Event, Entrant, WaitingListDB |
+| Manage entrant limits | Event, Organizer, WaitingListDB |
 
 ## WaitingListDB
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Store and retrieve waiting list data | WaitingList, DB |
-| Manage attendee selections | WaitingList, DB |
+| Manage entrant selections | WaitingList, DB |
 | Handle waiting list updates | WaitingList, DB |
 
 ## Notification
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
-| Send notifications to attendees | Attendee, NotificationDB |
+| Send notifications to entrants | Entrant, NotificationDB |
 | Send notifications to organizers | Organizer, NotificationDB |
-| Manage notification preferences | Attendee, Organizer, NotificationDB |
+| Manage notification preferences | Entrant, Organizer, NotificationDB |
 
 ## NotificationDB
 | Responsibility | Collaborator(s) |
