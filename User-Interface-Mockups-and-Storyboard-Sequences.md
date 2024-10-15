@@ -1,11 +1,13 @@
-## User Interface Mockup
+### User Interface Mockup
 
-## Story Board Use Case Flows:
+## Story Board UI Flow:
+Figma link: [UI Mockup (Figma)](https://www.figma.com/design/KulS16o7rBa2NHRhF6suKn/App-Storyboard?m=auto&t=F0ZMUlJLXK28Kbur-1)
 
 ![App Storyboard](https://github.com/user-attachments/assets/5d710b5f-3d93-4737-813e-e05b4bea2349)
 
 
 ## Story Board Screen Descriptions
+Figma Link: [UI Descriptions (Figma)](https://www.figma.com/design/Ja25BAuGTPNjYGeBP4PmHz/Storyboard-Descriptions?node-id=0-1&t=KEGk63jg8wERB4NK-1)
 
 ![image](https://github.com/user-attachments/assets/1751a1ba-26e4-4cfb-8ee3-9c9ce355729b)
 ![image](https://github.com/user-attachments/assets/d4a56176-0247-45b2-81e2-68fa4e951376)
