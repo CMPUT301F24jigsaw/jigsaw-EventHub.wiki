@@ -22,26 +22,26 @@
 | Join waiting list for events | Event, WaitingList |
 | Leave waiting list | Event, WaitingList |
 | Accept/decline event invitations | Event, Notification |
-| Store and retrieve entrant data | AttendeeDB |
+| Store and retrieve attendee data | AttendeeDB |
 | Scan QR codes | QRCode |
 
 ## AttendeeDB
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
-| Store and retrieve entrant data | Attendee, DB |
-| Manage entrant profiles | Attendee, DB |
-| Handle entrant authentication | Attendee, DB |
+| Store and retrieve attendee data | Attendee, DB |
+| Manage attendee profiles | Attendee, DB |
+| Handle attendee authentication | Attendee, DB |
 
 ## Organizer
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Create and manage events | Event, EventDB |
 | Generate QR codes for events | QRCode |
-| View entrant lists | Entrant, WaitingList |
+| View attendee lists | Attendee, WaitingList |
 | Manage facility profile | Profile |
 | Upload/update event posters | Event |
-| Set entrant limits | Event, WaitingList |
-| Initiate entrant selection | WaitingList |
+| Set attendee limits | Event, WaitingList |
+| Initiate attendee selection | WaitingList |
 | Send notifications | Notification |
 | Manage cancellations | Event, WaitingList, Notification |
 | Store and retrieve organizer data | OrganizerDB |
@@ -104,15 +104,15 @@
 ## WaitingList
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
-| Maintain list of interested entrants | Event, Entrant, WaitingListDB |
-| Handle entrant selection | Event, Entrant, WaitingListDB |
-| Manage entrant limits | Event, Organizer, WaitingListDB |
+| Maintain list of interested attendees | Event, Attendee, WaitingListDB |
+| Handle attendee selection | Event, Attendee, WaitingListDB |
+| Manage attendee limits | Event, Organizer, WaitingListDB |
 
 ## WaitingListDB
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Store and retrieve waiting list data | WaitingList, DB |
-| Manage entrant selections | WaitingList, DB |
+| Manage attendee selections | WaitingList, DB |
 | Handle waiting list updates | WaitingList, DB |
 
 ## Notification
