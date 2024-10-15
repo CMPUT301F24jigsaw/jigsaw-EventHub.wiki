@@ -9,3 +9,6 @@ Android app to help you share, find and join local events in nearby communities.
 - Vikasini Senthilkumar
 - Tomiwa
 - Excel 
+- Ashwin Chockalingam Shanmugam 
+
+## Project Part 2 Deliverables
