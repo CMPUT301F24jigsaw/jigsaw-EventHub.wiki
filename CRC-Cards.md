@@ -2,6 +2,7 @@
 ## User
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
+| Base class for all user types | Entrant, Organizer, Admin |
 | Manage personal information | Profile |
 | Upload/remove profile picture | Profile |
 | Receive notifications | Notification |
@@ -10,25 +11,26 @@
 ## DB
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
+| Base class for all DB classes | All other DB classes |
 | Manage database connections | All other DB classes |
 | Handle database transactions | All other DB classes |
 | Ensure data consistency | All other DB classes |
 
-## Entrant
+## Attendee
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Join waiting list for events | Event, WaitingList |
 | Leave waiting list | Event, WaitingList |
 | Accept/decline event invitations | Event, Notification |
-| Store and retrieve entrant data | EntrantDB |
+| Store and retrieve entrant data | AttendeeDB |
 | Scan QR codes | QRCode |
 
-## EntrantDB
+## AttendeeDB
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
-| Store and retrieve entrant data | Entrant, DB |
-| Manage entrant profiles | Entrant, DB |
-| Handle entrant authentication | Entrant, DB |
+| Store and retrieve entrant data | Attendee, DB |
+| Manage entrant profiles | Attendee, DB |
+| Handle entrant authentication | Attendee, DB |
 
 ## Organizer
 | Responsibility | Collaborator(s) |
@@ -116,9 +118,9 @@
 ## Notification
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
-| Send notifications to users | User, NotificationDB |
+| Send notifications to attendees | Attendee, NotificationDB |
 | Send notifications to organizers | Organizer, NotificationDB |
-| Manage notification preferences | User, Organizer, NotificationDB |
+| Manage notification preferences | Attendee, Organizer, NotificationDB |
 
 ## NotificationDB
 | Responsibility | Collaborator(s) |
