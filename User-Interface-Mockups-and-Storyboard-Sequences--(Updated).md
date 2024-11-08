@@ -1,4 +1,4 @@
-### User Interface Mockup
+# User Interface Mockup
 
 ## Story Board UI Flow:
 Figma link: [UI Mockup (Figma)](https://www.figma.com/design/KulS16o7rBa2NHRhF6suKn/App-Storyboard?node-id=0-1&node-type=canvas&t=GsBnmiN0Kf8CiW8J-0)
