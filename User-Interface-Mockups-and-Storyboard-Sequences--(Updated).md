@@ -5,7 +5,7 @@ Figma link: [UI Mockup (Figma)](https://www.figma.com/design/KulS16o7rBa2NHRhF6s
 
 ![App Storyboard (2)](https://github.com/user-attachments/assets/396097b1-34d2-4d68-8e61-dcfced21c7c9)
 
-## Story Board Screen Descriptions
+## Story Board Screen Descriptions:
 Figma Link: [UI Descriptions (Figma)](https://www.figma.com/design/Ja25BAuGTPNjYGeBP4PmHz/Storyboard-Descriptions?node-id=0-1&t=KEGk63jg8wERB4NK-1)
 
 ![image](https://github.com/user-attachments/assets/1751a1ba-26e4-4cfb-8ee3-9c9ce355729b)
