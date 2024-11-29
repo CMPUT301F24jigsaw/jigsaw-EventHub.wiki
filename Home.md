@@ -17,5 +17,10 @@ Android app to help you share, find and join local events in nearby communities.
 
 ## Project Part 3 Deliverables
 - [[Object-Oriented Design|Object-Oriented Design]]
-- [[User Interface Mockups and Storyboard Sequences (Updated) |User Interface Mockups and Storyboard Sequences (Updated)]]
+- [[User Interface Mockups and Storyboard Sequences (Part 3) |User Interface Mockups and Storyboard Sequences (Updated)]]
 - [[CRC cards|CRC cards]]
+
+## Project Part 4 Deliverables
+- [[Object-Oriented Design|Object-Oriented Design]]
+- [[User Interface Mockups and Storyboard Sequences (Part 4) |User Interface Mockups and Storyboard Sequences (Updated)]]
+- [[CRC cards (modified)|CRC cards (modified)]]
