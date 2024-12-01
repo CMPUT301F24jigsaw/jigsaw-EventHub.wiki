@@ -4,17 +4,17 @@
 ## Planning Meeting
 **User Stories planned**
 
-US 
+- US 
 
 
 ## Sprint Retrospective
 **What went well?**
 
-US
+- US
 
 **What could be improved?**
 
-US
+- US
 
 
 ## Sprint Review
@@ -33,17 +33,17 @@ US
 ## Planning Meeting
 **User Stories planned**
 
-US 
+- US 
 
 
 ## Sprint Retrospective
 **What went well?**
 
-US
+- US
 
 **What could be improved?**
 
-US
+- US
 
 
 ## Sprint Review
@@ -62,17 +62,17 @@ US
 ## Planning Meeting
 **User Stories planned**
 
-US 
+- US 
 
 
 ## Sprint Retrospective
 **What went well?**
 
-US
+- US
 
 **What could be improved?**
 
-US
+- US
 
 
 ## Sprint Review
