@@ -21,7 +21,7 @@ Date: 22 - 26 November 2024
 ## Sprint Review
 **Work Completed**
 
-- Device Identification for Entrant and Organizer
+- Sign up page for Entrant and Organizer
 - Developed a basic UI for the entrant.
 
 **Work not completed**
