@@ -4,11 +4,13 @@
 ## User Stories planned
 US 
 
+
 ## Sprint Retrospective
 ## What went well?
 US
 ## What could be improved?
 US
+
 
 ## Sprint Review
 ## Work Completed 
@@ -17,17 +19,20 @@ US
 - US
 
 
+
 # Project Part 4 SPRINT 3: November 27, 2024
 
 ## Planning Meeting
 ## User Stories planned
 US 
 
+
 ## Sprint Retrospective
 ## What went well?
 US
 ## What could be improved?
 US
+
 
 ## Sprint Review
 ## Work completed 
@@ -36,17 +41,20 @@ US
 - US
 
 
+
 # Project Part 4 SPRINT 3: November 30, 2024
 
 ## Planning Meeting
 ## User Stories planned
 US 
 
+
 ## Sprint Retrospective
 ## What went well?
 US
 ## What could be improved?
 US
+
 
 ## Sprint Review
 ## Work Completed 
