@@ -87,7 +87,7 @@ Date: 30 November 2024 - 2 December 2024
 ## Sprint Review
 **Work Completed**
 
-- Implemented and completed most of the features and user stories with the appropriate database integration.
+- Implemented and completed most of the user stories with the appropriate database integration.
 - Updating the Wiki.
 
 **Work not completed**
