@@ -6,3 +6,13 @@
 | Upload/remove profile picture | Profile |
 | Receive notifications | Notification |
 | View event details | Event |
+
+## Event
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Store event details | EventDB |
+| Manage event poster | EventDB |
+| Track registration dates | WaitingList |
+| Track event capacity | WaitingList |
+| Handle geolocation requirements | GeoLocation |
+
