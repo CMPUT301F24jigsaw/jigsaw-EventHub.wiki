@@ -22,7 +22,7 @@ Date: 22 - 26 November 2024
 **Work Completed**
 
 - Device Identification for Entrant and Organizer
-- Basic UI for the Entrant.
+- Developed a basic UI for the entrant.
 
 **Work not completed**
 
@@ -54,7 +54,7 @@ Date: 27 - 29 November 2024
 **Work Completed**
 
 - Implementation of Entrant and Organizer Database.
-- Finished half way through the User Stories
+- Completed half of the user stories
 
 **Work not completed**
 
@@ -87,7 +87,7 @@ Date: 30 November 2024 - 2 December 2024
 ## Sprint Review
 **Work Completed**
 
-- Most of the features and user stories implemented and complete.
+- Implemented and completed most of the features and user stories with the appropriate database integration.
 - Updating the Wiki.
 
 **Work not completed**
