@@ -2,21 +2,21 @@
 [Sprint Review 1 Google Docs](https://docs.google.com/document/d/12qrFmTlmOrr7QvC35ldI7F08PVBJmjcKEQiNISTu4U0/edit?usp=sharing)
 
 ## Planning Meeting
-## User Stories planned
+**User Stories planned**
 US 
 
 
 ## Sprint Retrospective
-## What went well?
+**What went well?**
 US
-## What could be improved?
+**What could be improved?**
 US
 
 
 ## Sprint Review
-## Work Completed 
+**Work Completed**
 - US
-## Work not completed 
+**Work not completed**
 - US
 
 
@@ -24,21 +24,21 @@ US
 # Project Part 4 SPRINT 2: 27 - 29 November, 2024
 
 ## Planning Meeting
-## User Stories planned
+**User Stories planned**
 US 
 
 
 ## Sprint Retrospective
-## What went well?
+**What went well?**
 US
-## What could be improved?
+**What could be improved?**
 US
 
 
 ## Sprint Review
-## Work completed 
+**Work Completed**
 - US
-## Work not completed 
+**Work not completed**
 - US
 
 
@@ -46,19 +46,20 @@ US
 # Project Part 4 SPRINT 3: 30 November 2024 - 2 December 2024
 
 ## Planning Meeting
-## User Stories planned
+**User Stories planned**
 US 
 
 
 ## Sprint Retrospective
-## What went well?
+**What went well?**
 US
-## What could be improved?
+**What could be improved?**
 US
 
 
 ## Sprint Review
-## Work Completed 
+**Work Completed**
 - US
-## Work not completed 
+**Work not completed**
 - US
+
