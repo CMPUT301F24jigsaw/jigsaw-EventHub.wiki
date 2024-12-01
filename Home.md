@@ -5,7 +5,6 @@ Android app to help you share, find and join local events in nearby communities.
 
 ## Team Members:
 - Rishi Renchen 
-- Rishabh Sharma
 - Vikasini Senthilkumar
 - Oluwatomiwa Orimoloye
 - Excel Ojeifo 
@@ -24,3 +23,4 @@ Android app to help you share, find and join local events in nearby communities.
 - [[Object-Oriented Design|Object-Oriented Design]]
 - [[User Interface Mockups and Storyboard Sequences (Part 4) |User Interface Mockups and Storyboard Sequences (Updated)]]
 - [[CRC cards (modified)|CRC cards (modified)]]
+- [[Sprint Planning and Reviews|Sprint Planning and Reviews]]
