@@ -11,11 +11,11 @@ Date: 22 - 26 November 2024
 ## Sprint Retrospective
 **What went well?**
 
-- US
+- We successfully focused on completing user stories and made significant progress, despite being initially behind schedule.
 
 **What could be improved?**
 
-- US
+- Task time management and communication could be enhanced to streamline our workflow.
 
 
 ## Sprint Review
@@ -42,11 +42,11 @@ Date: 27 - 29 November 2024
 ## Sprint Retrospective
 **What went well?**
 
-- US
+- Successfully set up the database for both Entrants and Organizers and made significant progress, completing half of the user stories.
 
 **What could be improved?**
 
-- US
+- UI design, task time management, and team communication could be enhanced for better efficiency and coordination.
 
 
 ## Sprint Review
@@ -74,11 +74,11 @@ Date: 30 November 2024 - 2 December 2024
 ## Sprint Retrospective
 **What went well?**
 
-- US
+- We accomplished as much as possible despite the hurdles and time constraints.
 
 **What could be improved?**
 
-- US
+- With more time, we could have enhanced the UI and fully completed the project.
 
 
 ## Sprint Review
