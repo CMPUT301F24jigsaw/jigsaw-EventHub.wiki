@@ -1,5 +1,5 @@
 # Project Part 4 SPRINT 1: November 22, 2024
-[[Sprint Review 1 Google Docs|Sprint Review 1 Google Docs]]
+[Sprint Review 1 Google Docs](https://docs.google.com/document/d/12qrFmTlmOrr7QvC35ldI7F08PVBJmjcKEQiNISTu4U0/edit?usp=sharing)
 
 ## Planning Meeting
 ## User Stories planned
