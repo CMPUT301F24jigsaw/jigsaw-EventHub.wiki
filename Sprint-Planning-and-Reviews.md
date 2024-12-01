@@ -9,15 +9,19 @@ US
 
 ## Sprint Retrospective
 **What went well?**
+
 US
 **What could be improved?**
+
 US
 
 
 ## Sprint Review
 **Work Completed**
+
 - US
 **Work not completed**
+
 - US
 
 
@@ -26,20 +30,25 @@ US
 
 ## Planning Meeting
 **User Stories planned**
+
 US 
 
 
 ## Sprint Retrospective
 **What went well?**
+
 US
 **What could be improved?**
+
 US
 
 
 ## Sprint Review
 **Work Completed**
+
 - US
 **Work not completed**
+
 - US
 
 
@@ -48,19 +57,24 @@ US
 
 ## Planning Meeting
 **User Stories planned**
+
 US 
 
 
 ## Sprint Retrospective
 **What went well?**
+
 US
 **What could be improved?**
+
 US
 
 
 ## Sprint Review
 **Work Completed**
+
 - US
 **Work not completed**
+
 - US
 
