@@ -5,10 +5,10 @@ Android app to help you share, find and join local events in nearby communities.
 
 ## Team Members:
 - Rishi Renchen 
+- Ashwin Chockalingam Shanmugam 
 - Vikasini Senthilkumar
 - Oluwatomiwa Orimoloye
 - Excel Ojeifo 
-- Ashwin Chockalingam Shanmugam 
 
 ## Project Part 2 Deliverables
 - [[User Interface Mockups and Storyboard Sequences|User Interface Mockups and Storyboard Sequences]]
