@@ -28,7 +28,9 @@ Date: 22 - 26 November 2024
 
 - Implementation of Database.
 
+**Current system state**
 
+- Basic UI designed for the Entrant, with initial concepts for the Organizer and Admin interfaces.
 
 # Project Part 4 - SPRINT 2:
 Date: 27 - 29 November 2024
@@ -60,6 +62,10 @@ Date: 27 - 29 November 2024
 
 - Implementation of Admin Database and user stories.
 - Test Cases
+
+**Current system state**
+
+- Developed Entrant and Organizer interfaces with database integration.
 
 
 
@@ -93,4 +99,8 @@ Date: 30 November 2024 - 2 December 2024
 **Work not completed**
 
 - US
+
+**Current system state**
+
+- Completed the app with a fully functional database.
 
