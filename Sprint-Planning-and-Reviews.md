@@ -21,11 +21,12 @@ Date: 22 - 26 November 2024
 ## Sprint Review
 **Work Completed**
 
-- US
+- Device Identification for Entrant and Organizer
+- Basic UI for the Entrant.
 
 **Work not completed**
 
-- US
+- Implementation of Database.
 
 
 
@@ -52,11 +53,13 @@ Date: 27 - 29 November 2024
 ## Sprint Review
 **Work Completed**
 
-- US
+- Implementation of Entrant and Organizer Database.
+- Finished half way through the User Stories
 
 **Work not completed**
 
-- US
+- Implementation of Admin Database and user stories.
+- Test Cases
 
 
 
@@ -84,7 +87,8 @@ Date: 30 November 2024 - 2 December 2024
 ## Sprint Review
 **Work Completed**
 
-- US
+- Most of the features and user stories implemented and complete.
+- Updating the Wiki.
 
 **Work not completed**
 
