@@ -1,4 +1,5 @@
 # Project Part 4 SPRINT 1: November 22, 2024
+[[Sprint Review 1 Google Docs|Sprint Review 1 Google Docs]]
 
 ## Planning Meeting
 ## User Stories planned
@@ -20,7 +21,8 @@ US
 
 
 
-# Project Part 4 SPRINT 3: November 27, 2024
+# Project Part 4 SPRINT 2: November 27, 2024
+[[Sprint Review 2 Google Docs|Sprint Review 2 Google Docs]]
 
 ## Planning Meeting
 ## User Stories planned
@@ -43,6 +45,7 @@ US
 
 
 # Project Part 4 SPRINT 3: November 30, 2024
+[[Sprint Review 3 Google Docs|Sprint Review 3 Google Docs]]
 
 ## Planning Meeting
 ## User Stories planned
