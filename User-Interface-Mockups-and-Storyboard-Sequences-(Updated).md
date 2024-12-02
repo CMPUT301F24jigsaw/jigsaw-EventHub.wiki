@@ -3,7 +3,8 @@
 ## Story Board UI Flow:
 Figma link: [UI Mockup (Figma)](https://www.figma.com/design/KulS16o7rBa2NHRhF6suKn/App-Storyboard?node-id=0-1&node-type=canvas&t=GsBnmiN0Kf8CiW8J-0)
 
-![App Storyboard (2)](https://github.com/user-attachments/assets/396097b1-34d2-4d68-8e61-dcfced21c7c9)
+![Group 1](https://github.com/user-attachments/assets/0d18b63e-440d-409d-b16f-2336e76d3968)
+
 
 ## Story Board Screen Descriptions:
 Figma Link: [UI Descriptions (Figma)](https://www.figma.com/design/Ja25BAuGTPNjYGeBP4PmHz/Storyboard-Descriptions?node-id=0-1&t=KEGk63jg8wERB4NK-1)
