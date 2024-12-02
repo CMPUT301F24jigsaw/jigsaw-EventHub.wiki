@@ -53,7 +53,7 @@
 | Navigate to DeleteProfile fragment | |
 
 
-# Entrant
+## Entrant
 ## NotificationActivity
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
@@ -62,7 +62,7 @@
 | Disabling notifications | EventDB |
 
 
-# NotificationAdapter
+## NotificationAdapter
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Display a list of notifications | EventDB, NotificationActivity |
@@ -77,14 +77,14 @@
 | Show message when no events are found | |
 
 
-# UserHomePage
+## UserHomePage
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Display bottom navigation and switch fragments | EventDB, UserHomePage |
 | Load fragments based on navigation | UserEventPage, UserMyprofile, UserScanQR, NotificationActivity, UserInvitePageActivity |
 
 
-# UserInviteInfo
+## UserInviteInfo
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Display event details | UserInvitePage |
