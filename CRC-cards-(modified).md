@@ -7,12 +7,49 @@
 | Receive notifications | Notification |
 | View event details | Event |
 
-## Event
+# Admin
+## AdminHomePage
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Manage bottom navigation bar | ProfilesFragment, EventActivity, FacilitiesFragment |
+| Load fragments dynamically | FragmentManager |
+| Set default profile fragment | ProfilesFragment |
+
+## Events
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Store event details | EventDB |
 | Manage event poster | EventDB |
-| Track registration dates | WaitingList |
 | Track event capacity | WaitingList |
-| Handle geolocation requirements | GeoLocation |
+| Represent the data structure of an event | EventActivity |
+| Provide getter methods for event attributes  | EventAdapter |
+
+
+## EventAvtivity
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display event list in RecyclerView | EventAdapter |
+| Fetch events from DB  | EventDB |
+| Removal of events | Event |
+| Handle live updates for events | EventDB |
+
+
+## FacilitiesFragment
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display a list of facilities | EventDB |
+| Allow facility removal | EventDB, FacilityArrayAdapter |
+| Fetch facilities from Firestore | EventDB |
+| Update UI with live data | FacilityArrayAdapter, EventDB |
+
+
+
+## ProfilesFragment
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display list of user profiles | EventDB |
+| Filter profiles based on username | |
+| Handle profile selection | DeleteProfile, ProfileArrayAdapter |
+| Navigate to DeleteProfile fragment | |
+
 
