@@ -15,14 +15,9 @@ Figma link: [UI Mockup (Figma)](https://www.figma.com/design/zyrY4N2XntqlMpvvFv5
 
 
 ## Story Board Screen Descriptions:
-Figma Link: [UI Descriptions (Figma)](https://www.figma.com/design/Ja25BAuGTPNjYGeBP4PmHz/Storyboard-Descriptions?node-id=0-1&t=KEGk63jg8wERB4NK-1)
 
-![image](https://github.com/user-attachments/assets/1751a1ba-26e4-4cfb-8ee3-9c9ce355729b)
-![image](https://github.com/user-attachments/assets/d4a56176-0247-45b2-81e2-68fa4e951376)
-![image](https://github.com/user-attachments/assets/ed1546c8-fc42-491c-863f-0aa985cc4b5b)
-![image](https://github.com/user-attachments/assets/d77bdd58-0faa-447b-a561-5711bc98743e)
-![image](https://github.com/user-attachments/assets/3b187ad0-aec9-445f-9629-3d2709ac12f3)
-![image](https://github.com/user-attachments/assets/ba956508-4d28-40c9-bedd-12ad7504526d)
-![image](https://github.com/user-attachments/assets/e3434990-6d9b-48e5-8d8f-207ef7199ae3)
-![image](https://github.com/user-attachments/assets/7a52ece6-31f5-46f1-8249-1c954995271b)
+![image](https://github.com/user-attachments/assets/ab96a719-84c4-44e2-8748-9a1d16052e9d)
+![image](https://github.com/user-attachments/assets/411dc185-b86d-4721-8bd3-ddae5ee2be3e)
+![image](https://github.com/user-attachments/assets/35589d96-72d8-4a71-ba78-6160d99523ab)
+
 
