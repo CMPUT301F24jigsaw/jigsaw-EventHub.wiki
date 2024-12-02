@@ -53,3 +53,89 @@
 | Navigate to DeleteProfile fragment | |
 
 
+# Entrant
+## NotificationActivity
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Gets notifications from Firestore | EventDB, NotificationAdapter |
+| Update UI with fetched notifications | NotificationAdapter |
+| Disabling notifications | EventDB |
+
+
+# NotificationAdapter
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display a list of notifications | EventDB, NotificationActivity |
+| Bind notification data to list items | NotificationActivity |
+| Handle clicks and display notifications | NotificationActivity |
+
+# UserEventPage
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Fetch registered events for the user | EventDB, UserHomePage |
+| Display events in a RecyclerView | EventsAdapter |
+| Show message when no events are found | |
+
+
+# UserHomePage
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display bottom navigation and switch fragments | EventDB, UserHomePage |
+| Load fragments based on navigation | UserEventPage, UserMyprofile, UserScanQR, NotificationActivity, UserInvitePageActivity |
+
+
+# UserInviteInfo
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display event details | UserInvitePage |
+| Handle accepting or declining invitations and Updating DB | EventDB |
+
+
+## UserInvitePageActivity
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display events the user has been accepted into | UserInvitePageAdapter |
+| Fetch events from DB based on user ID | EventDB |
+| Populate events in the RecyclerView list. | UserInvitePageAdapter |
+| Handle user ID retrieval | |
+
+
+## UserMainPage
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display main page with buttons for registered and waitlisted events. | UserEventPage |
+| Handle button clicks to load appropriate fragment. | FragmentManager |
+| Switch between fragments based on user selection. | UserWaitlistPage |
+
+
+
+## UserMyProfile
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display user's profile info (username, email, profile picture). | EventDB |
+| Allow users to edit profile details. | UserMyProfileEdit |
+| Fetch and display profile data from DB. | EventDB |
+| Load the profile image from DB. | EventDB |
+
+
+## UserMyProfileEdit
+| **Responsibility**                                             | **Collaborator(s)**                 |
+|---------------------------------------------------------------|------------------------------------|
+| Display profile fields for editing.                           | EventDB, OnProfileUpdateListener |
+| Update user's profile information in Firestore.               | EventDB |
+| Notify parent fragment of profile changes.                    | OnProfileUpdateListener |
+
+
+## UserScanQR
+| **Responsibility**                                             | **Collaborator(s)**                 |
+|---------------------------------------------------------------|------------------------------------|
+| Launch QR scanner for scanning event-related codes.           | EventDetailsActivity |
+| Validate QR scan result for event link.                       | EventDetailsActivity |
+| Show error dialog for invalid QR codes.                       | |
+
+
+## UserWaitlistPage
+| **Responsibility**                                             | **Collaborator(s)**                 |
+|---------------------------------------------------------------|------------------------------------|
+| Display a list of events the user is waitlisted for.          | EventDB, WaitlistAdapter |
+| Fetch event details from Firestore based on user waitlist.    | EventDB, WaitlistAdapter |
