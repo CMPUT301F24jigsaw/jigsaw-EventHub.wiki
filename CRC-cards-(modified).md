@@ -69,7 +69,7 @@
 | Bind notification data to list items | NotificationActivity |
 | Handle clicks and display notifications | NotificationActivity |
 
-# UserEventPage
+## UserEventPage
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Fetch registered events for the user | EventDB, UserHomePage |
