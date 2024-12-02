@@ -1,11 +1,67 @@
+## Event
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Store event details | User, EventDB |
+| Manage event registration and waiting list | User, Admin, EventDB |
+| Handle event images | User |
+| Set and retrieve event information like max attendees, date, description | User, EventDB |
+| Send notifications to attendees | NotificationService, User, Admin |
+| Manage event's geolocation settings | Geolocation, User, Admin |
+| Update event details | Admin, EventDB, User |
+| Handle event invitations and track declined users | User, Admin | 
+| Maintain event's sampled user list | User, Admin | 
+
 ## User
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
-| Base class for all user types | Entrant, Organizer, Admin |
+| Base class for all user types | User, Organizer, Admin |
 | Manage personal information | Profile |
 | Upload/remove profile picture | Profile |
 | Receive notifications | Notification |
 | View event details | Event |
+| Handle user location (latitude, longitude) | Geolocation |
+
+
+## Facility
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Store facility details (name, location, capacity) | EventDB |
+| Add events to the facility | EventDB |
+| Remove events from the facility | EventDB |
+| Verifying if the event is hosted by the facility | EventDB |
+| Validate facility information | EventDB |
+| Handle facility's event list | EventDB |
+
+
+
+## EventDetailsActivity
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display event details (name, description, geolocation, QR) | EventDB |
+| Handle "Join Waitlist" button | EventDB |
+| Gets event data | EventDB |
+| Handle adding user to the waitlist | EventDB |
+| Show event information (QR code, geolocation) | EventDB |
+
+
+## UploadImage
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Upload image to Firebase Storage | EventDB |
+| Handle success and failure of image upload | |
+| Provide callbacks for upload completion | UserSignUp, EventSignUp |
+
+
+## UserSignUp
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Handle user registration process | EventDB |
+| Manage user role-based navigation | UserHomePage, OrganizerHomePage |
+| Request and handle location permissions | |
+| Save user data to Firestore | EventDB |
+| Handle image upload during sign-up | |
+| Validate and check existing users | EventDB |
+
 
 # Admin
 ## AdminHomePage
