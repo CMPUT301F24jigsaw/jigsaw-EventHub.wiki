@@ -53,5 +53,5 @@
 | US 03.03.02 | As an administrator, I want to be able to remove hashed QR code data. | medium | 4 | yes |
 | US 03.04.01 | As an administrator, I want to be able to browse events. | medium | 3 | yes |
 | US 03.05.01 | As an administrator, I want to be able to browse profiles. | medium | 3 | yes |
-| US 03.06.01 | As an administrator, I want to be able to browse images. | medium | 3 | no |
+| US 03.06.01 | As an administrator, I want to be able to browse images. | medium | 3 | yes |
 | US 03.07.01 | As an administrator I want to remove facilities that violate app policy. | high | 5 | yes |
