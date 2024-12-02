@@ -168,3 +168,59 @@
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
 | Collect and validate event details | EventDB, OrganizerEventPage |
+
+
+# Organizer: Facility
+## OrganizerHomePage
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Handle navigation between fragments | OrganizerMyProfile, OrganizerEventActivity, OrganizerFacilityActivity |
+
+## OrganizerInvitedUsers
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display and manage invited users | EventDB |
+| Remove invited users | EventDB |
+
+
+
+## OrganizerMyProfile
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display organizer's profile | EventDB |
+| Handle profile updates | OrganizerMyProfileEdit |
+
+
+## OrganizerCanceledUser
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Retrieve event and declined users | EventDB |
+| Display declined users in UI |  |
+
+
+## OrganizerSampleEntrant
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Sample entrants from waiting list | EventDB |
+| Notify sampled and non-sampled users | EventDB |
+
+
+## OrganizerSelectedUser
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Gets event ID based on event name and organizer ID | EventDB |
+| Retrieve and display registered users for the event | EventDB |
+
+
+## OrganizerViewWaitlist
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display users on the event's waitlist | EventDB, WaitlistAdapter |
+| Allow sampling of users from the waitlist | OrganizerSampleEntrant |
+
+## WaitlistAdapter
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Display user data in a RecyclerView | EventDB, User, Geolocation |
+| Gets geolocation data and display it | |
+
