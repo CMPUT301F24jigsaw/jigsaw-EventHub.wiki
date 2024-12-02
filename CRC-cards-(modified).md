@@ -53,7 +53,7 @@
 | Navigate to DeleteProfile fragment | |
 
 
-## Entrant
+# Entrant
 ## NotificationActivity
 | Responsibility | Collaborator(s) |
 |-----------------|-----------------|
@@ -139,3 +139,32 @@
 |---------------------------------------------------------------|------------------------------------|
 | Display a list of events the user is waitlisted for.          | EventDB, WaitlistAdapter |
 | Fetch event details from Firestore based on user waitlist.    | EventDB, WaitlistAdapter |
+
+
+# Organizer: Event
+## OrganizerAddEvent
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Collect and validate event details | Event, Facility |
+| Upload event images | |
+| Generate and save QR codes | EventDB |
+| Store events in Firestore | EventDB |
+| Notify when event is added | OnEventAddedListener |
+
+
+## OrganizerEventActivity
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Manage event list and interaction UI | OrganizerEventAdapter, EventDB |
+
+
+## OrganizerEventAdapter
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Collect and validate event details | OrganizerEventPage, OrganizerEventActivity, OrganizerEventInfo |
+
+
+## OrganizerEventInfo
+| Responsibility | Collaborator(s) |
+|-----------------|-----------------|
+| Collect and validate event details | EventDB, OrganizerEventPage |
